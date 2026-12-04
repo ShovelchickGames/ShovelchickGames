@@ -46,15 +46,35 @@ Timeline
 
 The notes are dated from 30 November to 3 December 2026. The Knight and the Wizard were started on the first day. The Dragon was the longest, running across three days.
 
-[The Knight 30 Nov · a studio intro, a title screen and a first battle](#knight)
+[](#knight)
 
-[The Wizard 30 Nov to 1 Dec · new rules, spells and animations](#wizard)
+### The Knight
 
-[The Rogue 1 Dec · a dark board, coloured cards and instants](#rogue)
+30 Nov · a studio intro, a title screen and a first battle
 
-[The Dragon 1 to 3 Dec · the largest game, with many sets and monsters](#dragon)
+[](#wizard)
 
-[The Lich King 3 Dec · official card types, a second set and a review](#lich)
+### The Wizard
+
+30 Nov to 1 Dec · new rules, spells and animations
+
+[](#rogue)
+
+### The Rogue
+
+1 Dec · a dark board, coloured cards and instants
+
+[](#dragon)
+
+### The Dragon
+
+1 to 3 Dec · the largest game, with many sets and monsters
+
+[](#lich)
+
+### The Lich King
+
+3 Dec · official card types, a second set and a review
 
 Game 1 · 30 November 2026 · 22 chapters
 
@@ -68,15 +88,9 @@ The studio intro came next. A silhouetted woman walks in from the left, dragging
 
 ![A black silhouette of a woman walks onto a white screen dragging a shovel, lifts it and strikes the ground. The studio name appears at the point of impact.](img/knight-intro.gif)
 
-The studio intro as a looping GIF, from the Knight's notes. The game plays the same sequence live, and a player can skip it.
-
 ![The title screen: THE in small black letters above KNIGHT in heavy black letters, with a black Play button below.](img/knight-title-play.png)
 
-The title screen, with a Play button added in chapter 010.
-
 ![The first card battle board, with portraits for Sir Roderick and the Rats and rows of placeholder cards.](img/knight-board.png)
-
-The first card battle, Sir Roderick against the Rats, with placeholder cards on both sides.
 
 #### What is a data file?
 
@@ -86,31 +100,35 @@ If a setting is missing or misspelled, the game stops and names the file. That r
 
 ### Key moments
 
-1. 001
+1.  001
 
-   A home for the project: folders, a licence and rules for the AI assistants.
-2. 002
+    A home for the project: folders, a licence and rules for the AI assistants.
 
-   The first window opens. The game is a MonoGame project, built to run on both Windows and macOS.
-3. 004–007
+2.  002
 
-   The studio intro is drawn in code. The silhouette walks, turns and strikes, and its outline is refined over four chapters.
-4. 009–010
+    The first window opens. The game is a MonoGame project, built to run on both Windows and macOS.
 
-   The intro leads to a title screen. The heavy title lettering is made from images, and a Play button follows.
-5. 011
+3.  004–007
 
-   Settings move into data files, so the code becomes the engine and the files define the game.
-6. 018
+    The studio intro is drawn in code. The silhouette walks, turns and strikes, and its outline is refined over four chapters.
 
-   The first complete card battle. Each side has 20 life, five slots, a 40-card deck and a Mana Well that grows each turn.
-7. 021
+4.  009–010
 
-   The game packs into one file of about 50 MB that runs without installing anything else.
+    The intro leads to a title screen. The heavy title lettering is made from images, and a Play button follows.
+
+5.  011
+
+    Settings move into data files, so the code becomes the engine and the files define the game.
+
+6.  018
+
+    The first complete card battle. Each side has 20 life, five slots, a 40-card deck and a Mana Well that grows each turn.
+
+7.  021
+
+    The game packs into one file of about 50 MB that runs without installing anything else.
 
 ![A card battle board in which a blocking creature is being destroyed by an attacker.](img/knight-attack.png)
-
-A blocker destroyed during an attack. Chapter 018 notes that the rules were first readings and were written as settings where possible, so they could be changed in one place.
 
 ### Carried forward
 
@@ -128,55 +146,57 @@ Cards became a collection. The first set grew to 100 cards, with each side drawi
 
 ![A battle against the Rats. Damaged creatures show orange defence numbers.](img/wiz-damaged.png)
 
-A battle in which damaged creatures show orange defence numbers, from chapter 002.
-
 ![The victory screen, with a Next Battle button.](img/wiz-won.png)
-
-The victory screen after beating the Rats, with a button for the next battle.
 
 ![A creature card being dragged over a glowing empty slot.](img/wiz-drag.png)
 
-Dragging a creature over the slot it can enter, from chapter 004.
-
 ![A newly cast creature card with a cartoon cloud and the letters Zzz over its picture.](img/wiz-asleep.png)
-
-A newly cast creature sleeps under a cloud until its side's turn ends.
 
 ### Key moments
 
-1. 002
+1.  002
 
-   Mordenhalden, a wizard, becomes the hero. Beating the Rats leads to the Zombies.
-2. 003
+    Mordenhalden, a wizard, becomes the hero. Beating the Rats leads to the Zombies.
 
-   Spells arrive. A spell hits one enemy creature and then goes to its caster's discard pile. Fireball's cost was set later, and the owner lowered it from 4 to 3 in chapter 005.
-3. 004
+2.  003
 
-   Dragging replaces clicking. A new creature's sleep cloud was redrawn several times, until it faded in once when cast and out once when the turn ended.
-4. 005
+    Spells arrive. A spell hits one enemy creature and then goes to its caster's discard pile. Fireball's cost was set later, and the owner lowered it from 4 to 3 in chapter 005.
 
-   The first real set reaches 100 cards. A throwaway program played 4,000 computer games for each pairing. The notes say the Zombies were meant to be harder but were about as hard as the Rats.
-5. 006–007
+3.  004
 
-   Fireball flies across the board and explodes. Zap and Lightning Bolt get their own cast and impact effects.
-6. 009
+    Dragging replaces clicking. A new creature's sleep cloud was redrawn several times, until it faded in once when cast and out once when the turn ended.
 
-   When something fails to load, an error box names the file and, for broken JSON, the line. Before this, a mistake in an edited file stopped the game without saying why.
-7. 010
+4.  005
 
-   A short synthesized clunk plays as the title screen appears.
-8. 011
+    The first real set reaches 100 cards. A throwaway program played 4,000 computer games for each pairing. The notes say the Zombies were meant to be harder but were about as hard as the Rats.
 
-   The data moves out of the program. The published game file drops from 112.7 MB to 40.5 MB, and the data sits in a 71.9 MB pack beside it.
-9. 012
+5.  006–007
 
-   A new rule of the series: every game starts with the studio intro, then the Dungine splash, then the title screen.
+    Fireball flies across the board and explodes. Zap and Lightning Bolt get their own cast and impact effects.
+
+6.  009
+
+    When something fails to load, an error box names the file and, for broken JSON, the line. Before this, a mistake in an edited file stopped the game without saying why.
+
+7.  010
+
+    A short synthesized clunk plays as the title screen appears.
+
+8.  011
+
+    The data moves out of the program. The published game file drops from 112.7 MB to 40.5 MB, and the data sits in a 71.9 MB pack beside it.
+
+9.  012
+
+    A new rule of the series: every game starts with the studio intro, then the Dungine splash, then the title screen.
 
 ### Try the effects
 
 #### Fireball in flight
 
 A recreation of the effect described in chapter 006: a bright core, a trailing flame, then a burst of fire and embers. The flight and the impact each take 0.6 seconds.
+
+Cast Fireball
 
 Press the button to cast.
 
@@ -186,7 +206,7 @@ A recreation of chapter 004: a cloud and black "Zzz" letters over a creature tha
 
 Cinder Dog
 
-Creature · Dog\
+Creature · Dog  
 Sleeps until its side's turn ends.
 
 1/2
@@ -196,6 +216,8 @@ ZzzZzzZ
 #### Sound
 
 The notes describe two sounds: a sharp clunk with a low knock as the title appears (chapter 010), and a thunderclap with a fading rumble for Lightning Bolt (chapter 007). These are close recreations made for this page, not the game's own files.
+
+Play the title clunk Play the thunderclap
 
 Sound needs a press first, because browsers block sound until then.
 
@@ -219,60 +241,57 @@ Most of the Rogue's work was about how the board looks and feels. The board went
 
 ![A battle between Mordenhalden and the Rats in a window titled The Rogue.](img/rogue-first.png)
 
-The first battle in the copied game, from chapter 001. The window reads The Rogue, but the game still played as The Wizard.
-
 ![A dark board with off-white cards, Mordenhalden against the Rats.](img/rogue-dark.png)
 
-The dark board with off-white cards, from chapter 006.
-
-![The Rats' cards in a purple frame, on both sides of the board.](img/rogue-colors.png)
-
-The Rats' cards in their purple frame, from chapter 008. The frames were drawn from vector art and turned into images.
+![The Rats&#39; cards in a purple frame, on both sides of the board.](img/rogue-colors.png)
 
 ![A card rising from a half-hidden hand, then being dragged with a gentle float.](img/rogue-hand.gif)
 
-A card rises from the half-hidden hand when the pointer rests on it, then floats as it is dragged. From chapter 007.
-
 ### Key moments
 
-1. 002
+1.  002
 
-   Portraits are shrunk to 512 pixels in the packed game only. The data pack falls from 144.6 MB to 98.9 MB, and the source art stays full size.
-2. 003
+    Portraits are shrunk to 512 pixels in the packed game only. The data pack falls from 144.6 MB to 98.9 MB, and the source art stays full size.
 
-   The window stays a fixed size on the intros and title screen, so they always look the same.
-3. 006
+2.  003
 
-   The board takes the colour of the old card face, and the cards become off-white. Buttons stay light so they are not lost on the dark board.
-4. 008
+    The window stays a fixed size on the intros and title screen, so they always look the same.
 
-   Each card now has a colour. Six frames (Purple, Red, White, Blue, Green and Colourless) are drawn once, and the game writes the card's name and numbers on top at run time.
-5. 009
+3.  006
 
-   Tamora joins as a rogue, with a dark leather look and a dagger. Her backstory starts with a merchant who will not pay her.
-6. 010
+    The board takes the colour of the old card face, and the cards become off-white. Buttons stay light so they are not lost on the dark board.
 
-   The End Turn button becomes a circle with three looks: dim when the turn cannot end, dim with a light moving around it when it can end but a card can still be cast, and bright when nothing is left to do.
-7. 011
+4.  008
 
-   Mobs (the monsters) now carry their own cards in their own files.
-8. 012
+    Each card now has a colour. Six frames (Purple, Red, White, Blue, Green and Colourless) are drawn once, and the game writes the card's name and numbers on top at run time.
 
-   A new set of 150 cards, in White, Blue and Green. Instants can be cast on either side's turn. They go onto a stack, and the newest one resolves first.
-9. 013
+5.  009
 
-   A card in hand grows when pointed at, and the old status line at the top of the board is removed.
+    Tamora joins as a rogue, with a dark leather look and a dagger. Her backstory starts with a merchant who will not pay her.
+
+6.  010
+
+    The End Turn button becomes a circle with three looks: dim when the turn cannot end, dim with a light moving around it when it can end but a card can still be cast, and bright when nothing is left to do.
+
+7.  011
+
+    Mobs (the monsters) now carry their own cards in their own files.
+
+8.  012
+
+    A new set of 150 cards, in White, Blue and Green. Instants can be cast on either side's turn. They go onto a stack, and the newest one resolves first.
+
+9.  013
+
+    A card in hand grows when pointed at, and the old status line at the top of the board is removed.
+
 10. 014
 
     The game closes at version 1.0.0.0, with its changelog, release notes, roadmap and known issues filled in.
 
 ![A blue hand and two instants waiting on a stack in the middle of the board.](img/rogue-stack.png)
 
-Two instants waiting on the stack, from chapter 012. The picture is a test board drawn by a throwaway program.
-
 ![A blue card in hand, enlarged to twice its size, over the board.](img/rogue-hover.png)
-
-A hovered card drawn at twice its size, from chapter 013.
 
 #### What is a stack?
 
@@ -304,19 +323,19 @@ A one-bit picture has only two values for each pixel: black or white. To show sh
 
 Chapters 013 to 021 gave the monsters decks. Each of the Bats, Hags, Kobolds, Ogres, Skeletons, Skeleton Warriors, Spiders and five kinds of Slime got 40 cards and the same opponent behaviour as the Rats and Zombies. Chapter 022 then gave each monster a colour, which shows as a ring around its portrait.
 
-| Monster | Cards | Portrait colour |
-| --- | --- | --- |
-| Rats | Purple | Purple and Red |
-| Zombies | Purple (cards unchanged) | All five: Purple, Red, Green, Blue, White |
-| Bats | Purple | Purple |
-| Hags | Purple, Red | Purple |
-| Kobolds | Red | Red |
-| Ogres | Green, Purple | Red |
-| Skeletons | Purple | Purple |
-| Skeleton Warriors | Purple, Red | Purple |
-| Blue, Green, Purple, Red Slimes | One colour each | Each slime in its own colour |
-| Rainbow Slime | Two cards each of five colours | Red, for now |
-| Spiders | Green, Purple, Red | Green |
+| Monster                         | Cards                          | Portrait colour                           |
+|---------------------------------|--------------------------------|-------------------------------------------|
+| Rats                            | Purple                         | Purple and Red                            |
+| Zombies                         | Purple (cards unchanged)       | All five: Purple, Red, Green, Blue, White |
+| Bats                            | Purple                         | Purple                                    |
+| Hags                            | Purple, Red                    | Purple                                    |
+| Kobolds                         | Red                            | Red                                       |
+| Ogres                           | Green, Purple                  | Red                                       |
+| Skeletons                       | Purple                         | Purple                                    |
+| Skeleton Warriors               | Purple, Red                    | Purple                                    |
+| Blue, Green, Purple, Red Slimes | One colour each                | Each slime in its own colour              |
+| Rainbow Slime                   | Two cards each of five colours | Red, for now                              |
+| Spiders                         | Green, Purple, Red             | Green                                     |
 
 ### A board that shows its state
 
@@ -332,6 +351,8 @@ A recreation of chapter 039: the band flashes once for each point lost, and the 
 
 -3
 
+Lose 3 life Gain 2 life
+
 ### Turn phases
 
 Chapter 039 added a strip of eight phases between the two sides: Start, Draw, Mana, Primary, Combat, Secondary, Cleanup and End. Only three of them are real steps in the game: Primary, Combat and End. The others are shown for now, and the chapter says so. Try moving through the turn.
@@ -341,6 +362,8 @@ Chapter 039 added a strip of eight phases between the two sides: Start, Draw, Ma
 The glowing box slides to the next phase. A dot marks the three real steps.
 
 Dot = a real game step: Primary, Combat and End.
+
+Next phase
 
 ### Sets, codes and reprints
 
@@ -360,38 +383,43 @@ The hand was made into a fan, with the cards overlapping. Eight cards fill the w
 
 ![A close-up of the round End Turn button at full brightness, with its light moving around the circle.](img/rogue-endclose.png)
 
-The End Turn button in its brightest state. It began as a circle in The Rogue, and in The Dragon it moved to sit after the phase strip. Note that this picture is from The Rogue, before the move.
-
 #### A change that was not made by the same tool
 
 Chapter 039 records that the fonts were swapped by a different AI tool, ChatGPT, and not by the assistant that wrote the notes. The new fonts, Emberkeep Sans, are a renamed copy of Liberation Sans. The notes say this changed the look of the card text, which now uses a proportional sans-serif, and that some rules text now wraps to a second line.
 
 ### Key moments
 
-1. 001
+1.  001
 
-   The Rogue's engine and all its content come across under the new name. The game becomes The Dragon.
-2. 012
+    The Rogue's engine and all its content come across under the new name. The game becomes The Dragon.
 
-   The published pack falls from about 100 MB to 13 MB, by leaving out the front and side views the game does not use yet.
-3. 013–021
+2.  012
 
-   The Bats, Hags, Kobolds, Ogres, Skeletons, Skeleton Warriors, Spiders and five kinds of Slime each get a 40-card deck.
-4. 024–030
+    The published pack falls from about 100 MB to 13 MB, by leaving out the front and side views the game does not use yet.
 
-   Portraits gain rings of colour. Life, mana and the pile counters become badges and curved bands around each portrait.
-5. 033
+3.  013–021
 
-   Set names, four-letter codes and card ids are written down as rules, with a check at load time.
-6. 037
+    The Bats, Hags, Kobolds, Ogres, Skeletons, Skeleton Warriors, Spiders and five kinds of Slime each get a 40-card deck.
 
-   Alpha One adds 276 cards with new names.
-7. 039
+4.  024–030
 
-   Hover and zoom sizes are exact at any window size. Counter bands take the curve of the portrait. A life change is shown with a flash.
-8. 040
+    Portraits gain rings of colour. Life, mana and the pile counters become badges and curved bands around each portrait.
 
-   The phase strip, hand limit, sets with icons and art, and life feedback are finished. The game is closed as the end of its iteration.
+5.  033
+
+    Set names, four-letter codes and card ids are written down as rules, with a check at load time.
+
+6.  037
+
+    Alpha One adds 276 cards with new names.
+
+7.  039
+
+    Hover and zoom sizes are exact at any window size. Counter bands take the curve of the portrait. A life change is shown with a flash.
+
+8.  040
+
+    The phase strip, hand limit, sets with icons and art, and life feedback are finished. The game is closed as the end of its iteration.
 
 ### Carried forward
 
@@ -427,33 +455,42 @@ The rest of the iteration tidied the engine. The board works out its layout once
 
 ### Key moments
 
-1. 002
+1.  002
 
-   The set becomes Alpha. The window stops being locked to the board's shape, so it can be maximised, and F11 gives full screen.
-2. 003
+    The set becomes Alpha. The window stops being locked to the board's shape, so it can be maximised, and F11 gives full screen.
 
-   Creature, Interrupt, Ritual, Charm and Relic become the official card types. Charm and Relic are refused until they have rules.
-3. 004
+2.  003
 
-   Common, Uncommon, Rare and Epic become the official rarities, listed in data.
-4. 005
+    Creature, Interrupt, Ritual, Charm and Relic become the official card types. Charm and Relic are refused until they have rules.
 
-   Beta is added: 277 cards, with rarities taken from the original game's common, uncommon and rare cards. It has no lands.
-5. 007
+3.  004
 
-   Each rarity gets a colour, and the set icon on a card is painted in it.
-6. 008–010
+    Common, Uncommon, Rare and Epic become the official rarities, listed in data.
 
-   Large cards get bigger rules text. The window keeps the board's shape, and black bars show only in full screen.
-7. 012
+4.  005
 
-   Esc asks before a forfeit or before leaving the title screen. The sort arrow is drawn smoothly.
-8. 013
+    Beta is added: 277 cards, with rarities taken from the original game's common, uncommon and rare cards. It has no lands.
 
-   A review finds nine issues, and each is fixed with a test.
-9. 021–023
+5.  007
 
-   Packages are pinned so every machine restores the same versions. Unused code and fonts are removed.
+    Each rarity gets a colour, and the set icon on a card is painted in it.
+
+6.  008–010
+
+    Large cards get bigger rules text. The window keeps the board's shape, and black bars show only in full screen.
+
+7.  012
+
+    Esc asks before a forfeit or before leaving the title screen. The sort arrow is drawn smoothly.
+
+8.  013
+
+    A review finds nine issues, and each is fixed with a test.
+
+9.  021–023
+
+    Packages are pinned so every machine restores the same versions. Unused code and fonts are removed.
+
 10. 024–025
 
     The game closes at version 1.0.0.0. Its final notes say that the game had not been played on screen since chapter 012, and list the checks it did run.
@@ -472,18 +509,18 @@ Across all five games
 
 Some ideas started in one game and were used in every game after it. The table shows where they began and where they went.
 
-| Idea | First appeared | Where it went next |
-| --- | --- | --- |
-| Define the game in data files, and let the code read them | The Knight, ch. 011 | Used in every game. The Lich King moved the last game-specific values into data (ch. 022). |
-| One scene per screen (intro, title, board) | The Knight, ch. 009 | Kept through The Lich King, which added question screens (ch. 012). |
-| Errors that name the file and line | The Wizard, ch. 009 | Kept in every game. The Dragon's version stamp was added to the same kind of message (ch. 013). |
-| Publishing as one file, then a data pack | The Knight, ch. 021, then The Wizard, ch. 011 | The Rogue shrank the pack (ch. 002), and The Dragon left out unused images (ch. 012). |
-| The studio intro and the Dungine splash | The Knight, ch. 004; The Wizard, ch. 012 | The splash became a series rule. It is shown in every game. |
-| Rules kept apart from drawing | The Knight, ch. 022 (a lesson) | Used by The Wizard, The Rogue and The Lich King, and tested without a window. |
-| The stack, where the newest card resolves first | The Rogue, ch. 012 | Kept as interrupts in The Lich King (ch. 003). |
-| Cards with set codes and ids | The Dragon, ch. 033 | Used by Alpha and Beta in The Lich King, which checks reprints against each other. |
-| Mobs own their cards | The Rogue, ch. 011 | The Dragon gave the monsters decks, and their colours came from data (ch. 022). |
-| Rarity as a list in data | The Lich King, ch. 004 | Rarity colours on the set icon (ch. 007), and a sort by rarity. |
+| Idea                                                      | First appeared                                | Where it went next                                                                              |
+|-----------------------------------------------------------|-----------------------------------------------|-------------------------------------------------------------------------------------------------|
+| Define the game in data files, and let the code read them | The Knight, ch. 011                           | Used in every game. The Lich King moved the last game-specific values into data (ch. 022).      |
+| One scene per screen (intro, title, board)                | The Knight, ch. 009                           | Kept through The Lich King, which added question screens (ch. 012).                             |
+| Errors that name the file and line                        | The Wizard, ch. 009                           | Kept in every game. The Dragon's version stamp was added to the same kind of message (ch. 013). |
+| Publishing as one file, then a data pack                  | The Knight, ch. 021, then The Wizard, ch. 011 | The Rogue shrank the pack (ch. 002), and The Dragon left out unused images (ch. 012).           |
+| The studio intro and the Dungine splash                   | The Knight, ch. 004; The Wizard, ch. 012      | The splash became a series rule. It is shown in every game.                                     |
+| Rules kept apart from drawing                             | The Knight, ch. 022 (a lesson)                | Used by The Wizard, The Rogue and The Lich King, and tested without a window.                   |
+| The stack, where the newest card resolves first           | The Rogue, ch. 012                            | Kept as interrupts in The Lich King (ch. 003).                                                  |
+| Cards with set codes and ids                              | The Dragon, ch. 033                           | Used by Alpha and Beta in The Lich King, which checks reprints against each other.              |
+| Mobs own their cards                                      | The Rogue, ch. 011                            | The Dragon gave the monsters decks, and their colours came from data (ch. 022).                 |
+| Rarity as a list in data                                  | The Lich King, ch. 004                        | Rarity colours on the set icon (ch. 007), and a sort by rarity.                                 |
 
 By the numbers
 
@@ -517,12 +554,12 @@ The Lich King89
 
 ### The size of the published game
 
-| Game | What changed | Size |
-| --- | --- | --- |
-| The Wizard | Data moved out of the program file (ch. 011) | Program 112.7 MB → 40.5 MB, with a 71.9 MB pack beside it |
-| The Rogue | Portraits shrunk in the pack only (ch. 002) | Pack 144.6 MB → 98.9 MB |
-| The Dragon | Front and side views left out of the pack (ch. 012) | Pack about 100 MB → 13 MB |
-| The Lich King | Final published build (ch. 024) | Pack about 16 to 17 MB |
+| Game          | What changed                                        | Size                                                      |
+|---------------|-----------------------------------------------------|-----------------------------------------------------------|
+| The Wizard    | Data moved out of the program file (ch. 011)        | Program 112.7 MB → 40.5 MB, with a 71.9 MB pack beside it |
+| The Rogue     | Portraits shrunk in the pack only (ch. 002)         | Pack 144.6 MB → 98.9 MB                                   |
+| The Dragon    | Front and side views left out of the pack (ch. 012) | Pack about 100 MB → 13 MB                                 |
+| The Lich King | Final published build (ch. 024)                     | Pack about 16 to 17 MB                                    |
 
 Sizes are as the notes record them, and were measured on the machine each chapter describes.
 
@@ -558,68 +595,52 @@ Reference
 
 ## Words used on this page
 
-Engine
-
+Engine  
 The shared code that runs a game: screens, drawing, input and the rules. Each game was built on one.
 
-Scene
-
+Scene  
 One screen of the game, such as the studio intro, the title screen or the board.
 
-Data file
-
+Data file  
 A plain text file of numbers, names and settings, read by the game when it starts. The folder that holds them is called AppData.
 
-Repository
-
+Repository  
 The project's folder, with its full history. Each saved step in that history is a commit.
 
-Test
-
+Test  
 An automatic check that runs the game's code, for example a computer playing a full match.
 
-Publish
-
+Publish  
 Packing the game so it runs on another computer without a developer's tools.
 
-Data pack
-
+Data pack  
 A compressed file, named AppData.pak, that holds the game's data and sits beside the game.
 
-Mana Well
-
+Mana Well  
 The pool a side spends each turn to cast cards. It grows over time.
 
-Creature, spell, interrupt
-
+Creature, spell, interrupt  
 Card types. A creature stays on the board. A spell takes effect and goes to the discard pile. An interrupt can be cast at almost any moment.
 
-Stack
-
+Stack  
 A pile of cards waiting to take effect. The newest card resolves first.
 
-Set and set code
-
+Set and set code  
 A named collection of cards, with a short code such as DRGN that starts each card's id.
 
-Reprint
-
+Reprint  
 The same card, with the same name and numbers, in another set.
 
-Rarity
-
+Rarity  
 How common a card is: Common, Uncommon, Rare or Epic in The Lich King.
 
-Silhouette
-
+Silhouette  
 A shape filled in one solid colour, with no inner detail. The studio intro is drawn this way.
 
-Dithering
-
+Dithering  
 Making shades of grey from a pattern of black and white dots.
 
-Frame
-
+Frame  
 One still picture in an animation. A 24-frames-per-second film shows 24 of them each second.
 
 This page is built from the "Making of" notes in the five game folders: 114 chapters, dated 30 November to 3 December 2026. Where a chapter said something was not checked on screen or on a platform, this page keeps that. The sound and the animations on this page are recreations made from the notes' descriptions, not the games' own files.
